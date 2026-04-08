@@ -1,0 +1,15 @@
+name: support-triage-ops
+version: 1.0.0
+description: Deterministic enterprise support triage environment for evaluating multi-step reasoning, SLA management, cost control, and risk-aware ticket handling.
+tags:
+  - openenv
+  - enterprise
+  - support
+  - sla
+  - cost-aware
+difficulty:
+  easy: VIP refund triage with a single obvious resolution path.
+  medium: Duplicate cleanup and missing-information handling across a small queue.
+  hard: Long-horizon shift management under budget, time pressure, and risk tradeoffs.
+entrypoint: app.py
+environment_class: env.environment:SupportTriageEnv

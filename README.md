@@ -1,3 +1,12 @@
+---
+title: OpenEnv Support Env
+emoji: "🤖"
+colorFrom: blue
+colorTo: green
+sdk: docker
+pinned: false
+---
+
 # OpenEnv Support Triage
 
 A deterministic, production-style OpenEnv environment for enterprise support operations. The agent acts as a support ops coordinator handling a live queue of tickets, with SLAs, budget pressure, risk containment, and customer sentiment all competing at once.
